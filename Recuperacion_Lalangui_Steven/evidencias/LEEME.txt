@@ -1,0 +1,8 @@
+Guarda aquí las capturas REALES de la ejecución del programa:
+- opcion1_matematicas.png
+- opcion2_texto.png
+- opcion3_estadistica.png
+- opcion4_fechas.png
+- opcion5_salir.png
+
+Las capturas deben mostrar la consola de VS Code con los datos ingresados y los resultados.
